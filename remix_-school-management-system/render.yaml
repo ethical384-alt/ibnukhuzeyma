@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: school-management-app
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SUPABASE_POSTGRES_URL
+        value: postgresql://postgres:muscab123456dd@db.byxbyfkglevljiraacoc.supabase.co:5432/postgres
